@@ -1,0 +1,14 @@
+<h3 class="text-success">Listado de Productos</h3>
+
+<form class="mb-3" (submit)="agregarProducto(nombreProducto); $event.preventDefault()">
+  <div class="input-group">
+    <input #nombreProducto type="text" class="form-control" placeholder="Nuevo producto" />
+    <button class="btn btn-primary" type="submit">Agregar</button>
+  </div>
+</form>
+
+<ul class="list-group">
+  <li *ngFor="let item of productos" class="list-group-item">
+    {{ item }}
+  </li>
+</ul>
